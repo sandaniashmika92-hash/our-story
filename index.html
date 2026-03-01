@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Love ❤️</title>
+<style>
+body {
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 50px;
+  color: white;
+}
+
+.container {
+  background: rgba(0,0,0,0.3);
+  padding: 30px;
+  border-radius: 15px;
+}
+
+h1 {
+  font-size: 50px;
+}
+
+p {
+  font-size: 22px;
+}
+
+button {
+  padding: 15px 25px;
+  font-size: 20px;
+  border: none;
+  border-radius: 10px;
+  background: white;
+  color: #ff4b5c;
+  cursor: pointer;
+}
+
+button:hover {
+  background: pink;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>I Love You ❤️</h1>
+
+<p>
+From the moment you came into my life, everything became more beautiful.
+You are my happiness, my peace, and my favorite person.
+</p>
+
+<p>
+No matter what happens, I will always love you.
+Forever and always 💕
+</p>
+
+<button onclick="showMessage()">Click here</button>
+
+<p id="hiddenMessage"></p>
+
+</div>
+
+<script>
+function showMessage() {
+  document.getElementById("hiddenMessage").innerHTML =
+  "You are the best thing that ever happened to me ❤️";
+}
+</script>
+
+</body>
+</html>
